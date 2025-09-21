@@ -99,9 +99,9 @@ If Condition Example:
     $age = 18;
 
     if ($age >= 18) {
-        echo "You are an adult.";
+        echo "You are an dev.";
     } else {
-        echo "You are a minor.";
+        echo "You are a web dev.";
     }
 ?>
 
